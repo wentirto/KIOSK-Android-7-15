@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/htmlFullscreenContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <!--
+        ============================================================
+        WEBVIEW
+        ============================================================
+        WebView selalu memenuhi container.
+
+        Ketika renderer berada di Spot:
+            ukuran mengikuti ukuran Spot.
+
+        Ketika fullscreen:
+            ukuran mengikuti area fullscreen.
+    -->
+    <WebView
+        android:id="@+id/htmlFullscreenWebView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:background="#FFFFFF"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        android:clipChildren="true"
+        android:clipToPadding="true" />
+
+    <!--
+        ============================================================
+        BACK BUTTON
+        ============================================================
+        Tombol kembali hanya ditampilkan ketika fullscreen.
+    -->
+    <TextView
+        android:id="@+id/htmlFullscreenBackButton"
+        android:layout_width="116dp"
+        android:layout_height="92dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="←&#10;Kembali"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:elevation="8dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+</FrameLayout>
